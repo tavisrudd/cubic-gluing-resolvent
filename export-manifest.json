@@ -13,6 +13,15 @@
       "source_blob": null
     },
     {
+      "bytes": 1561,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "fc11c0e6c6c7a9b80add17a9e13f06d599b8317c0d7ac6cb2675902048b26d7c",
+      "source_blob": "cfd6a550758ddcbf97b608136e7130871345cf95"
+    },
+    {
       "bytes": 470,
       "mode": "100644",
       "path": "LICENSE",
@@ -66,7 +75,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "0cde28fdab6f97c3b789a6674e6ebb9ccae94eaac75f9d903e4eb3dda7da7682",
+      "sha256": "a8e2ad0d3782530d16df0a556bb08cc064d31d2e4f11e2770f71be2fefb513ac",
       "source_blob": null
     },
     {
@@ -191,5 +200,5 @@
   "repository": "cubic-gluing-resolvent",
   "repository_map_sha256": "baa6d273eb1134e2124d94c37fe82cdfc4483b964cce727904a4e9e3344b2cf8",
   "schema_version": 1,
-  "source_commit": "b4006aa046ddff9f77b9d6d9a24d080f84df17b0"
+  "source_commit": "a319313ba8b0c91f9bde7426bab4c3deded245d1"
 }
