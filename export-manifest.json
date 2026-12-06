@@ -1,8 +1,8 @@
 {
+  "content_sha256": "ab94848a34d74aedc173a6b7e780eb6336758f04f765627ebc780b99a96de820",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
-  "exporter_blob": "bc16a3f02957af1342e19dfe7fad78e003d8c5dc",
   "files": [
     {
       "bytes": 108,
@@ -71,39 +71,39 @@
       "source_blob": "dda882c1e61cd92a887363fec47be0b97d2c28ba"
     },
     {
-      "bytes": 303,
+      "bytes": 508,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "a8e2ad0d3782530d16df0a556bb08cc064d31d2e4f11e2770f71be2fefb513ac",
+      "sha256": "fbcd477c2355f360f71822f708a1626b3aab37be7cac22c34b50367dbdb16b78",
       "source_blob": null
     },
     {
-      "bytes": 1018,
+      "bytes": 1470,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "fc7ac2b22df8aa4ecf84362a72aa5675003d62cf53654cb753f1cfbcf45486ed",
-      "source_blob": "8f5c2e14a2b4beff27a94aafed2f934680cdfe29"
+      "sha256": "dd42afd0e01d27bac46441c7e4c52e9a4e95a6b491216fe59a41b7cf442bea91",
+      "source_blob": "ef0a182bb17a38df9730cbad9f0b51da2cb41d3d"
     },
     {
-      "bytes": 123897,
+      "bytes": 124498,
       "mode": "100644",
       "path": "cubic_gluing_resolvent.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "90fac5468adadb9510f60eb7b2c8083fe3a62dc85984212a9242c44ba6dd0e7c",
-      "source_blob": "9fe5749bc8b850d4a322c8c445c9547f9f01412f"
+      "sha256": "d0bc7db360cf7d3fc53579fe091e4c1f582d0ab635993aecf94cdafbef87147e",
+      "source_blob": "02067c2cd9daa11b68f681aa40fa019192a61e91"
     },
     {
-      "bytes": 33923,
+      "bytes": 34394,
       "mode": "100644",
       "path": "cubic_gluing_resolvent.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "1949be116089a836b6e409a8ee034b5e9afda55582d063a3959c8bba27f0a783",
-      "source_blob": "4521eabcd233a658321027818adfe2a46920b012"
+      "sha256": "b0bf87445d2a94ed23fc4ec1cf5ede2996e69db4ce0497b1c1033ab1abdf2593",
+      "source_blob": "af287c28ef162f5e50fe1ec9e5edfc0aae4a3aca"
     },
     {
       "bytes": 567,
@@ -192,13 +192,6 @@
     "cubic_gluing_resolvent.tex"
   ],
   "manifest_self_excluded": true,
-  "paper_ids": [
-    "cubic_gluing_resolvent"
-  ],
-  "paper_registry_sha256": "65c74312b1101055f086d5560d630e046ab8aa6dec5b734a1593501d77f62d1e",
-  "release_output_policy": "immutable-source",
   "repository": "cubic-gluing-resolvent",
-  "repository_map_sha256": "baa6d273eb1134e2124d94c37fe82cdfc4483b964cce727904a4e9e3344b2cf8",
-  "schema_version": 1,
-  "source_commit": "a319313ba8b0c91f9bde7426bab4c3deded245d1"
+  "schema_version": 1
 }
