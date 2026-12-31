@@ -29,10 +29,11 @@
 \newcommand{\disc}{\operatorname{disc}}
 \newcommand{\Or}{\operatorname{Or}}
 \newcommand{\Gal}{\operatorname{Gal}}
+\input{reader-annotations}
 
 \title{The Discriminant Resolvent of the \(A_5\)-Cubic Pencil}
 \author{Tavis Rudd}
-\date{August 2026}
+\date{December 2026}
 
 \begin{document}
 \maketitle
@@ -49,14 +50,15 @@ signed cubic parameter \(t\), put \(T=81t^2\).  The norm-axis period is
 \(\Gamma_0(3)\cap\Gamma(2)\).  Pullback to the signed cubic line splits the
 sign cover and turns the root cover into a cyclic \(A_3\)-splitting cover,
 ramified exactly over the fibres with five \(A_2\)-points.  We separate the
-modular cusps from the other cubic degenerations and identify the chordal
-hyperelliptic limit with an elliptic fifth power at the same modular value.
+modular cusps from the other cubic degenerations and show that the Jacobian of
+the chordal hyperelliptic limit is isogenous to an elliptic fifth power at the
+same modular value.
 \end{abstract}
 
 \noindent\textbf{Keywords.} cubic threefold; intermediate Jacobian;
 elliptic two-torsion; discriminant resolvent; modular curve; \(A_5\).
 
-\section{The result}
+\section{The result}\label{sec:result}
 
 Let \(W\subset\C^6\) be the hyperplane \(\sum_{i=0}^5z_i=0\).  The
 nonstandard transitive copy of \(A_5\subset S_6\) has two orbits
@@ -74,10 +76,18 @@ The outer coset of the normalizer \(S_5=N_{S_6}(A_5)\) fixes \(P\), negates
 \(Q\), and therefore sends \(X_t\) to \(X_{-t}\).  Thus \(t\) is the signed
 parameter and \(t^2\) is the unmarked parameter.
 
-We use the following precise input from the six-axis construction.
+Put \(X_\infty=\{Q=0\}\), and let \(B^\circ\subset\PP^1_t\) be the open set of
+parameters for which \(X_t\) is smooth; it is connected.  We call it the
+\emph{marked smooth cubic base}: its points are the smooth cubics \(X_t\)
+together with their action of the fixed group \(A_5\), and changing the sign
+of \(t\) twists this action by the outer automorphism.
+
+We use the following precise input from the six-axis construction.  Let
+\(\Omega\) be the set of the six conjugate subgroups \(D_5\subset A_5\) of
+order ten, and let \(J_6\) be the all-ones matrix of size six.
 
 \begin{proposition}[Programme input]\label{prop:programme-input}
-Over the connected smooth marked cubic base \(B^\circ\), there are a relative
+Over the marked smooth cubic base \(B^\circ\), there are a relative
 intermediate Jacobian \(\mathcal J\), an elliptic norm axis \(\mathcal E\), and
 an \(A_5\)-equivariant isogeny
 \[
@@ -92,7 +102,7 @@ the five-sheet local system
 \end{equation}
 The actual subgroup \(\ker(f)_{(2)}\) is one section of this candidate packet,
 and it selects one of the two non-\(\F_2\)-rational sheets.
-\end{proposition}
+\end{proposition}\ReaderCites{RuddEpilogue}
 
 \begin{proof}
 This is exactly \cite[Relative six-axis source and Principal gluing
@@ -107,8 +117,7 @@ the period calculation with this norm axis, rather than only with an elliptic
 factor in its isogeny class.
 
 \begin{theorem}[Cubic--modular resolvent]\label{thm:main}
-Set \(T=81t^2\).  Then the following assertions hold over the smooth cubic
-base.
+Set \(T=81t^2\).  Then the following assertions hold over \(B^\circ\).
 \begin{enumerate}
 \item The elliptic norm axis has
 \[
@@ -130,17 +139,17 @@ signed cubic coordinate identifies with the sign coordinate by
 \item The compact sign curve has genus zero, two cusps of widths \(2\) and
 \(6\), and two elliptic points of order three.  Its map to \(X_0(3)\) is
 ramified at the two cusps and nowhere else as a coarse map.
-\item The geometric mod-two monodromy of the actual norm axis over the marked
-smooth cubic base is exactly \(A_3\simeq C_3\).
+\item The geometric mod-two monodromy of the actual norm axis over
+\(B^\circ\) is exactly \(A_3\simeq C_3\).
 \item Over the signed cubic line, the cyclic cubic splitting cover is totally
 ramified exactly at the two points \(t^2=-1/3\) and is unramified at every
 other cubic boundary point.
 \end{enumerate}
-The smooth cubic base is obtained from the sign modular curve by deleting,
+The base \(B^\circ\) is obtained from the sign modular curve by deleting,
 in addition to the cusps over \(T=0,\infty\), the points over
 \(T=-27\) and \(T=729/5\).  Those last two values are interior modular
-points, not cusps.
-\end{theorem}
+points, not cusps.\uses{prop:programme-input,eq:packet}
+\end{theorem}\ReaderInteractive{loops}
 
 The theorem identifies local systems and their monodromy.  It does not say
 that a fivefold gluing is literally an elliptic \(2\)-isogeny, nor that the
@@ -155,7 +164,7 @@ the root, sign, and splitting covers, while their inertia separates modular
 cusps from the remaining cubic boundary.  At the chordal value, the Fourier
 equation becomes a Hankel catalecticant and supplies the limiting curve.
 
-\section{The finite \texorpdfstring{\(3+2\)}{3+2} resolvent}
+\section{The finite \texorpdfstring{\(3+2\)}{3+2} resolvent}\label{sec:finite}\ReaderPartOf{thm:main}
 
 Let \(V\) be a two-dimensional \(\F_2\)-vector space and
 \(V_4=\F_4\otimes_{\F_2}V\).  Scalar extension gives a distinguished
@@ -189,18 +198,18 @@ odd on each of the three-set and the two-set, while the second is even on
 both.  This proves the assertion.
 \end{proof}
 
-For a degree-three finite \(\acute etale\) cover \(C\to S\), let
+For a degree-three finite étale cover \(C\to S\), let
 \(\Or(C/S)\) denote the double cover associated to the sign of its monodromy
 in \(S_3\).  Lemma~\ref{lem:sign} proves
 \begin{equation}\label{eq:torsor-class}
  [D(V)]=[\Or(\PP(V)/S)]\quad\text{in }H^1(S,C_2).
-\end{equation}
+\end{equation}\uses{lem:sign}
 This equality of torsor classes is canonical.  A sheetwise isomorphism of
 the two covers has two choices, interchanged by the deck involution.  This
 minor distinction is what makes the normalization \(r=9t\), rather than
 \(r=-9t\), a convention.
 
-\begin{remark}[Higher-prime form]
+\begin{remark}[Higher-prime form]\label{rem:higher-prime}
 If \(V\) has
 dimension two over \(\F_\ell\), then, as \(\operatorname{PGL}(V)\)-sets,
 \[
@@ -219,10 +228,10 @@ compare the modular interpretation in
 \(\ell=2\), the normalizer is all of
 \(\operatorname{PGL}_2(\F_2)\), while
 \(C_{\rm ns}=A_3\).  Thus only at two does the entire nonsplit-Cartan orbit
-reduce to a double cover, namely the sign torsor above.
-\end{remark}
+reduce to a double cover, namely the sign torsor above.\uses{lem:sign}
+\end{remark}\ReaderCites{RebolledoWuthrich}
 
-Now let an elliptic curve be given locally, with \(2\) invertible, by
+\ReaderScope{passage:weierstrass}{Two-torsion of a Weierstrass equation}Now let an elliptic curve be given locally, with \(2\) invertible, by
 \[
  E:y^2=x^3+Ax+B.
 \]
@@ -237,28 +246,29 @@ Since \(\Delta_E=16\disc(f_2)\), it has the same square class as the elliptic
 discriminant.  Invariantly, \(\Delta_E\) is a nowhere-vanishing section of
 the twelfth power of the Hodge line; the double cover is the torsor of its
 square roots.  No global scalar equation for \(\Delta_E\) is implied before
-a Hodge trivialization is chosen.
+a Hodge trivialization is chosen.\ReaderScopeEnd
 
 Applying the lemma to \eqref{eq:packet} proves Theorem~\ref{thm:main}(2).
 It also gives a useful monodromy consequence: choosing one golden sheet
 reduces the mod-two image from \(S_3\) to
 \(A_3\simeq C_3\).
 
-\section{The cubic parameter and the actual norm axis}
+\section{The cubic parameter and the actual norm axis}\label{sec:axis}\ReaderPartOf{thm:main}\ReaderCites{VGY,Roulleau,Hartlieb}
 
 Two comparisons are needed here.  The first matches the cubic parameter with
 the explicit Prym chart; the second proves that this Prym is the actual
 polarized norm axis, not merely an elliptic curve in the same isogeny class.
 
 The period calculation starts with the quotient used by van Geemen and
-Yamauchi.  In their coordinate \(u\), two parameters in the
-Weierstrass model of its elliptic factor are
+Yamauchi.  Their normal form for the cubic has two parameters \(a,b\), which
+also determine the Weierstrass model of its elliptic factor.  The Fourier coordinates below, followed by a diagonal substitution, put every
+smooth \(X_t\) with \(u\ne-1\) in this form, with
 \[
  a(u)=-\frac{32(u-3)^4}{9(u+1)^3(u+3)^2},\qquad
- b(u)=-\frac{8(u-3)^2(u-1)}{(u+1)(u+3)^2}.
+ b(u)=-\frac{8(u-3)^2(u-1)}{(u+1)(u+3)^2},
 \]
-The proof of \cite[Proposition~3.1]{VGY} gives the generalized Weierstrass
-coefficients
+where \(u=ct\) for a square root \(c\) of five fixed there.  The proof of
+\cite[Proposition~3.1]{VGY} gives the generalized Weierstrass coefficients
 \begin{align*}
  a_1&=b^2/4+b-4,&
  a_3&=(a+b)^2/2+4a+6b-8,\\
@@ -266,7 +276,7 @@ coefficients
  a_4&=4(a+b-1),\\
  a_6&=(a+b-1)(8-4a-2ab-b^4/16-b^3/2-b^2-4b).
 \end{align*}
-Here is the coordinate comparison.  Index five of the six coordinates by
+\ReaderScope{passage:fourier}{Fourier coordinates}Here is the coordinate comparison.  Index five of the six coordinates by
 \(k\in\F_5\), index the last by \(\infty\), choose a fifth root \(\zeta\), and
 put
 \[
@@ -295,20 +305,21 @@ Geemen--Yamauchi normal form, with
 \[
  a=-\frac{32(s-3)^4}{9(s+1)^3(s+3)^2},\qquad
  b=-\frac{8(s-3)^2(s-1)}{(s+1)(s+3)^2}.
-\]
-Thus their signed parameter is \(u=s=ct\), and in particular
+\]\ReaderScopeEnd
+Thus \(u=s=ct\), and in particular
 \(u^2=5t^2\).  Substitution in the standard formulas for \(c_4\) and
 \(\Delta\) yields
 \begin{equation}\label{eq:j-t}
  j=\frac{9(3t^2+1)(27t^2+1)^3}{t^2}.
-\end{equation}
-The Fourier coefficients, diagonal normalization, and invariant calculation
-are replayed exactly in the paper's verification bundle.
+\end{equation}\ReaderCites{VGY}
+The Fourier coefficients and the invariant calculation are replayed exactly
+in the paper's verification bundle; the diagonal normalization is the
+substitution displayed above.
 
 Putting \(T=81t^2\), equation \eqref{eq:j-t} becomes
 \begin{equation}\label{eq:J}
  j=J(T)=\frac{(T+27)(T+3)^3}{T}.
-\end{equation}
+\end{equation}\uses{eq:j-t}
 This is the standard degree-four \(j\)-map on \(X_0(3)\).  A convenient
 Tate normal form is
 \begin{equation}\label{eq:tate}
@@ -318,25 +329,25 @@ The point \((0,0)\) has order three, and the standard Weierstrass formulas
 give
 \begin{equation}\label{eq:tate-invariants}
  \Delta(E_T)=T(T+27)^8,\qquad j(E_T)=J(T).
-\end{equation}
+\end{equation}\uses{eq:tate,eq:J}
 
 The equality of \(j\)-maps alone would identify only a generic elliptic
 isomorphism class.  The next proposition supplies the geometric comparison
 needed for the principal-kernel packet.
 
 \begin{proposition}[Actual-axis comparison]\label{prop:actual-axis}
-Over the common marked smooth \(A_5/D_5\) base, the van Geemen--Yamauchi
-Prym factor maps isomorphically, as a polarized
-elliptic scheme, to the
-primitive dihedral norm axis inside the intermediate Jacobian.  In
-particular its two-torsion local system is the \(\mathcal E[2]\) occurring in
-\eqref{eq:packet}.  Relative to \eqref{eq:tate}, it may differ by the
+Fix one subgroup \(D_5\in\Omega\), and form the van Geemen--Yamauchi quotient
+by its subgroup \(C_5\) of order five.  The resulting Prym factor extends to
+an elliptic scheme over \(B^\circ\), which maps isomorphically, as a polarized
+elliptic scheme, to the primitive norm axis of \(D_5\) inside the intermediate
+Jacobian.  In particular its two-torsion local system is the
+\(\mathcal E[2]\) occurring in \eqref{eq:packet}.  Relative to \eqref{eq:tate}, it may differ by the
 quadratic twist
 \[
  D(T)=(T+27)(T-729/5),
 \]
-which does not alter its two-torsion.
-\end{proposition}
+which does not alter its two-torsion.\uses{prop:programme-input,eq:packet,eq:tate}
+\end{proposition}\ReaderCites{VGY,RuddEpilogue}
 
 \begin{proof}
 Let \(\widetilde H\to H\) be the étale double cover whose Prym is the
@@ -377,11 +388,14 @@ Combining this with \eqref{eq:prym-pullback} gives
 The group of symmetric homomorphisms of elliptic schemes is torsion-free, so
 the factors five cancel.  Taking degrees now forces
 \(\deg\bar\phi=1\).  Thus \(\bar\phi\) is a polarized isomorphism on the open
-where the quotient diagram is smooth.  Both sides are elliptic schemes over
-the regular marked base; the generic isomorphism and its inverse extend
-uniquely by the Néron mapping property.  This also covers the smooth
-parameters at which an auxiliary quotient curve degenerates, as in the
-specialization argument of \cite[Proposition~3.2]{VGY}.
+\(U\subset B^\circ\) where the quotient diagram is smooth.  The axis
+\(\mathcal E\) is an elliptic scheme over the regular curve \(B^\circ\).
+Hence \(P_0\) extends from \(U\) to its Néron model over \(B^\circ\), which is
+an elliptic scheme, and \(\bar\phi\) and its inverse extend uniquely by the
+Néron mapping property.  The extension respects the principal polarizations, since it does so over the
+dense open \(U\).  This covers the smooth parameters at which an auxiliary
+quotient curve degenerates; compare the specialization argument of
+\cite[Proposition~3.2]{VGY}.
 
 It remains to identify the displayed model.  If \(c_4^{\rm VGY},c_6^{\rm
 VGY}\) and \(c_4^{\rm T},c_6^{\rm T}\) denote the invariants of the two
@@ -401,17 +415,17 @@ After \(T=81u^2/5\), direct factorization gives
 This proves the asserted twist class.  In characteristic different from two,
 a quadratic twist tensors the torsion representation by the scalar character
 \(\{\pm1\}\).  It is therefore trivial on two-torsion and preserves every
-cyclic order-three subgroup, although it need not preserve a chosen generator.
+cyclic order-three subgroup, although it need not preserve a chosen generator.\uses{prop:programme-input,eq:j-t,eq:J,eq:tate,eq:tate-invariants}
 \end{proof}
 
 The proof also explains the role of earlier results.  Roulleau exhibits the
 nonstandard \(A_5\)-pencil and its elliptic-power decomposition
-\cite[Theorem 11(D) and Lemma 17]{Roulleau}; Hartlieb places its intermediate
+\cite[Section~3.2]{Roulleau}; Hartlieb places its intermediate
 Jacobians in a one-dimensional special subvariety
 \cite[Lemma 5.5 and Proposition 5.7]{Hartlieb}.  Neither statement by itself
 identifies the relative two-division packet used here.
 
-\section{The modular \texorpdfstring{\(S_3\)}{S3}-diagram}
+\section{The modular \texorpdfstring{\(S_3\)}{S3}-diagram}\label{sec:modular}\ReaderPartOf{thm:main}
 
 With the actual-axis comparison in place, the three modular covers are the
 standard quotient covers of one mod-two torsor.
@@ -466,7 +480,7 @@ is
  y&=-\frac{v^2+3}{4},&
  T&=\frac{v^2(9-v^2)^2}{(1-v^2)^2},&
  r&=\frac{v(9-v^2)}{1-v^2}.\label{eq:split}
-\end{align}
+\end{align}\uses{eq:root,eq:sign}
 Substitution of \eqref{eq:root} and \eqref{eq:chosen-root} in the
 two-division cubic below gives zero, so \(y\) really selects a nonzero
 two-torsion point.  The last line directly verifies the root and sign cover
@@ -474,12 +488,12 @@ equations.  It realizes the
 classical fact that adjoining a root of an \(S_3\)-cubic and adjoining the
 square root of its discriminant generate its splitting field.
 
-\begin{corollary}[Golden orientation cyclicizes the rational packet]
+\begin{corollary}[Golden orientation cyclicizes the rational packet]\label{cor:golden-orientation}\uses{eq:resolvent-square,eq:packet}
 After base change to the sign curve, the root cover \(X_0(6)\to X_0(3)\)
 becomes a connected Galois cover of degree three with group \(A_3\simeq C_3\).
-It is the full splitting cover of the two-division cubic.  Hence, over the
-signed smooth cubic base, the rational three-sheet gluing packet has cyclic
-monodromy and any one rational sheet determines the other two.
+It is the full splitting cover of the two-division cubic.  Hence, over
+\(B^\circ\), the rational three-sheet gluing packet has cyclic monodromy and
+any one rational sheet determines the other two.
 \end{corollary}
 
 \begin{proof}
@@ -488,10 +502,10 @@ The sign subgroup has mod-two image \(A_3\), while a point stabilizer in
 pullback of the point-stabilizer cover to the sign cover has regular
 \(A_3\)-action on its three sheets.  Equivalently, the fibre product of
 \eqref{eq:root} and \eqref{eq:sign} is the splitting field parametrized by
-\eqref{eq:split}.
+\eqref{eq:split}.\uses{eq:resolvent-square,eq:root,eq:sign,eq:split,prop:actual-axis,lem:sign}
 \end{proof}
 
-\begin{corollary}[Kummer normal form and local monodromy]
+\begin{corollary}[Kummer normal form and local monodromy]\label{cor:kummer}\uses{eq:split,eq:sign}
 Let \(a^2=-3\).  For the coordinates in \eqref{eq:split},
 \begin{equation}\label{eq:kummer-cubic}
  r^2+27=\frac{(v^2+3)^3}{(v^2-1)^2},
@@ -513,7 +527,7 @@ The deck group is already rational over \(\Q(r)\): it is generated by
 \end{equation}
 Reversing the golden orientation sends \((r,v)\) to \((-r,-v)\) and
 conjugates \(\sigma\) to \(\sigma^{-1}\).
-\end{corollary}
+\end{corollary}\ReaderInteractive{sheets}
 
 \begin{proof}
 Both identities follow by substitution in \eqref{eq:split}.  Equivalently,
@@ -528,19 +542,19 @@ unramified; it is also unramified at the ordinary chordal points.  This proves
 Theorem~\ref{thm:main}(6).  Direct substitution gives
 \(r(\sigma(v))=r(v)\), and the fixed-point equation for \(\sigma\) is
 \(v^2=-3\).  Finally
-\(-\sigma(-v)=\sigma^{-1}(v)\), which proves the orientation assertion.
+\(-\sigma(-v)=\sigma^{-1}(v)\), which proves the orientation assertion.\uses{eq:split,eq:sign,sec:boundary}
 \end{proof}
 
-For completeness, the two-division cubic of \eqref{eq:tate}, obtained by
+\ReaderScope{passage:two-division}{Two-division cubic}For completeness, the two-division cubic of \eqref{eq:tate}, obtained by
 eliminating \(y\) from the equation and
 \(2y+(T+27)x+(T+27)^2=0\), is
 \[
  4x^3+(T+27)^2x^2+2(T+27)^3x+(T+27)^4.
-\]
+\]\ReaderScopeEnd
 Its discriminant is
 \begin{equation}\label{eq:disc}
  16T(T+27)^8.
-\end{equation}
+\end{equation}\uses{eq:tate}
 Thus its discriminant square class is exactly \(T\).  By
 Proposition~\ref{prop:actual-axis} and Lemma~\ref{lem:sign}, the exotic pair
 in the actual gluing packet is \eqref{eq:sign}.  Pulling back along
@@ -552,7 +566,7 @@ small loop around either deleted lift of the order-three point \(T=-27\)
 acts as a three-cycle.  Proposition~\ref{prop:actual-axis} transports this
 action to the actual norm axis.  This proves assertion~(5).
 
-\section{Compactification and the cubic boundary}
+\section{Compactification and the cubic boundary}\label{sec:boundary}\ReaderPartOf{thm:main}\ReaderCites{VGY}
 
 The modular orbifold attached to \(\Gamma_0(3)\) has two cusps of widths one
 and three and one
@@ -600,7 +614,7 @@ uniformization of the signed cubic parameter:
 \begin{equation}\label{eq:eta-t}
  \boxed{\displaystyle
  t(\tau)=3\left(\frac{\eta(3\tau)}{\eta(\tau)}\right)^6}
-\end{equation}
+\end{equation}\uses{eq:J,eq:sign}
 after the same deck convention.  In the \(h\)-coordinate, the two
 noncuspidal cubic boundary values below are especially simple:
 \[
@@ -623,8 +637,13 @@ cubic value & \(T\)-value & degeneration \\
 \bottomrule
 \end{tabular}
 \end{center}
+The cubic at \(t=0\) is the Segre cubic.  The verification bundle certifies the
+first three rows exactly, with nodes in the first two, and the determinantal
+equation of the chordal cubic.  It also certifies that no other member is
+singular; this follows as well from the smoothness criterion of
+\cite[Lemma~1.1]{VGY} in the Fourier coordinates above.
 
-\begin{proposition}[The chordal elliptic factor]\label{prop:chordal-factor}
+\begin{proposition}[The chordal elliptic factor]\label{prop:chordal-factor}\uses{sec:result,eq:J,sec:boundary}
 At \(T=729/5\), the actual transverse term of the pencil cuts a reduced
 degree-twelve divisor on the singular rational normal curve of the chordal
 cubic.  The limit intermediate Jacobian is the Jacobian of the
@@ -645,10 +664,10 @@ and the elliptic factor has
 \]
 Consequently the modular value \(h=5\) records the elliptic isogeny factor
 of the hyperelliptic chordal limit.
-\end{proposition}
+\end{proposition}\ReaderCites{ACT,CMGHL,Paulhus}
 
 \begin{proof}
-It is enough to treat one of the two marked points above \(T=729/5\), since
+It is enough to treat one of the two values of \(t\) above \(T=729/5\), since
 the outer normalizer exchanges them.  Let \(\zeta\) be a primitive fifth root
 of unity and put
 \[
@@ -674,7 +693,7 @@ It has the catalecticant form
  y&iu/2&z
  \end{pmatrix}.
 \]
-For completeness, write the five Hankel coordinates as \((a,b,c_0,d,e)\).
+\ReaderScope{passage:hankel}{Hankel coordinates}For completeness, write the five Hankel coordinates as \((a,b,c_0,d,e)\).
 The gradient of
 \[
  ac_0e+2bc_0d-ad^2-b^2e-c_0^3
@@ -689,7 +708,7 @@ gives \(ae=bd=c_0^2\).  If \(c_0=0\), they give \(b=d=0\) and \(ae=0\).
 Thus the reduced singular locus is the rank-one Hankel locus
 \[
  [a:b:c_0:d:e]=[r^4:r^3s:r^2s^2:rs^3:s^4],
-\]
+\]\ReaderScopeEnd
 a rational normal quartic, and the cubic is its secant variety.  This proves
 directly that \(t_0\) is the asserted chordal value.
 
@@ -714,28 +733,28 @@ The first-order deformation of \(P+t_0Q\) in this pencil is \(Q\); hence the
 nonvanishing criterion of Allcock--Carlson--Toledo shows that this direction
 is transverse to the chordal locus \cite[Lemma~2.5]{ACT}.  The general
 chordal-limit description therefore applies
-\cite[Remark~1.8]{CMGHL}.  The icosahedral action on \(C\simeq\PP^1\) has a
+\cite[Remark~1.8]{CMGHL}.  \ReaderScope{passage:icosahedral-form}{Icosahedral binary form}The icosahedral action on \(C\simeq\PP^1\) has a
 unique orbit of length twelve.  In a standard coordinate it is the zero
 divisor of
 \[
  su(s^{10}+11s^5u^5-u^{10}),
 \]
-which gives the displayed equation for \(C_{\rm ico}\).
+which gives the displayed equation for \(C_{\rm ico}\).\ReaderScopeEnd
 
 Paulhus proves the displayed isogeny decomposition and elliptic factor
 \cite[Theorem~2]{Paulhus}.  For the printed Weierstrass equation,
 \(c_4=1984=2^6\cdot31\) and \(\Delta=2000=2^4\cdot5^3\), hence
 \(j(E_{\rm ico})=2^{14}31^3/5^3\).  Direct substitution in
-\(J(T)=(T+27)(T+3)^3/T\) gives the same value at \(T=729/5\).
+\(J(T)=(T+27)(T+3)^3/T\) gives the same value at \(T=729/5\).\uses{sec:result,sec:axis,eq:J,sec:boundary}
 \end{proof}
 
-\begin{corollary}[Boundary reconstruction]\label{cor:boundary-reconstruction}
+\begin{corollary}[Boundary reconstruction]\label{cor:boundary-reconstruction}\uses{sec:result,prop:chordal-factor}
 The embedded branch orbit \(Z\subset\PP(W)\) determines the pair
 \((C,[Q|_C])\), hence the chordal central fibre and its projective
 first-order normal direction, which is the unique \(A_5\)-fixed normal line.
 Thus all \(A_5\)-invariant transverse directions have the same hyperelliptic
 limit.
-\end{corollary}
+\end{corollary}\ReaderCites{ACT}
 
 \begin{proof}
 Quadratic generation and \(I_Z(2)=I_C(2)\) recover \(C\) as a scheme; its
@@ -749,25 +768,25 @@ section.  Since \(A_5\) is perfect, it has no nontrivial complex character,
 so the section is invariant.  Its zero divisor is therefore an invariant
 effective divisor of degree twelve on \(C\simeq\PP^1\).  The nontrivial
 icosahedral orbit sizes are \(12,20,30,60\); hence that divisor is the unique
-reduced orbit \(Z\) of length twelve.
+reduced orbit \(Z\) of length twelve.\uses{prop:chordal-factor}
 \end{proof}
 
-Only \(T=0\) and \(T=\infty\) are cusps of \(X_0(3)\).  The marked smooth
-cubic base is therefore
+Only \(T=0\) and \(T=\infty\) are cusps of \(X_0(3)\).  By the table above, the
+marked smooth cubic base is
 \[
- \PP^1_t\setminus
+ B^\circ=\PP^1_t\setminus
  \{0,\infty,\ t^2=-1/3,\ t^2=9/5\},
 \]
 and its unmarked image is
 \[
  X_0(3)\setminus\{0,\infty,-27,729/5\}.
 \]
-On these opens, \(t\mapsto T=81t^2\) is finite \(\acute etale\).  Its
+On these opens, \(t\mapsto T=81t^2\) is finite étale.  Its
 compactification ramifies only over the two modular cusps.  This proves the
 boundary assertion of Theorem~\ref{thm:main} and prevents a misleading
-identification of every cubic degeneration with a cusp.
+identification of every cubic degeneration with a cusp.\proves{thm:main}\uses{prop:programme-input,eq:packet,lem:sign,prop:actual-axis,eq:J,eq:tate,eq:disc,eq:sign,eq:resolvent-square,cor:kummer}
 
-\section{Conclusion and scope}
+\section{Conclusion and scope}\label{sec:conclusion}\ReaderFocus{thm:main}\ReaderCites{LZ}
 
 The five-sheet packet is governed by one object: the \(S_3\)-torsor of
 ordered nonzero two-torsion on the relative norm axis.  Its two proper
@@ -797,10 +816,10 @@ system.
 
 \paragraph{Reproducibility.}
 The directory \texttt{verification/} contains deterministic exact
-certificates for the resolvent identities, the chordal orbit and ideal ranks,
-and the subgroup enumeration, together with expected outputs and a SHA-256
+certificates for the resolvent identities, the singular members of the pencil,
+the chordal orbit and ideal ranks, and the subgroup enumeration, together with expected outputs and a SHA-256
 manifest.  The \texttt{make check} target replays them, verifies the manifest,
-lints the source, builds the PDF, and rejects TeX warnings.
+builds the PDF, and rejects TeX warnings.
 
 \section*{AI assistance disclosure}
 
@@ -842,12 +861,14 @@ threefolds}, Math. Z. 310 (2025), article 52.
 \bibitem{LZ}
 E.~Looijenga and Y.~Zi,
 \emph{Monodromy and period map of the Winger pencil},
-Nagoya Math. J. 251 (2023), 561--602.
+J. Lond. Math. Soc. (2) 107 (2023), no.~4, 1351--1372;
+doi:10.1112/jlms.12713.
 
 \bibitem{Roulleau}
 X.~Roulleau,
-\emph{The Fano surface of the Klein cubic threefold},
-J. Math. Kyoto Univ. 49 (2009), no.~1, 113--129.
+\emph{Genus 2 curve configurations on Fano surfaces},
+Comment. Math. Univ. St. Pauli 59 (2010), no.~1, 51--64;
+arXiv:1002.4467v1.
 
 \bibitem{Paulhus}
 J.~Paulhus,
@@ -858,7 +879,9 @@ doi:10.2140/obs.2013.1.487.
 
 \bibitem{RuddEpilogue}
 T.~Rudd,
-\emph{Irrationality of cubic threefolds after one stabilization},
+\emph{Integral divisor products on the nonstandard \(A_5\)-invariant cubic
+pencil}, companion to \emph{One-stabilization irrationality and Hodge
+conservation for Fano threefolds},
 preprint, 2026.
 
 \bibitem{VGY}

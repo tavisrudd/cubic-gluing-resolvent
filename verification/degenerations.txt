@@ -1,0 +1,7 @@
+Fourier form of P+tQ verified with s=ct, c^2=5
+smooth unless t=0, t=infinity, t^2=-1/3 or t^2=9/5
+t=0, T=0: exactly 10 singular points, all nodes
+t=infinity, T=infinity: exactly 6 singular points, all nodes
+t^2=-1/3, T=-27: exactly 5 singular points, all of type A2
+t^2=9/5, T=729/5: multiple of the Hankel determinant
+PASS

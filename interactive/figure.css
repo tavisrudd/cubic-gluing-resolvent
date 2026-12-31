@@ -1,0 +1,18 @@
+.cgr svg { max-width:560px; margin:0 auto }
+.cgr svg text { text-anchor:middle; dominant-baseline:central }
+.cgr .cap { fill:var(--muted); paint-order:stroke; stroke:var(--wash); stroke-width:4px; stroke-linejoin:round }
+.cgr svg .from { text-anchor:start }
+.cgr svg .to { text-anchor:end }
+.cgr .rim { fill:none; stroke:var(--muted); stroke-width:1 }
+.cgr .path { fill:none; stroke:var(--rust); stroke-width:1.8 }
+.cgr .path.other { stroke-dasharray:5 3 }
+.cgr .gap { fill:none; stroke:var(--ink); stroke-width:1.6 }
+.cgr .home { fill:none; stroke:var(--muted); stroke-width:1.1; stroke-dasharray:3 2 }
+.cgr .sheet { fill:var(--wash); stroke:var(--blue); stroke-width:1.8 }
+.cgr .sheet.chosen { stroke-width:3.2 }
+.cgr .golden { fill:var(--wash); stroke:var(--rust); stroke-width:1.8 }
+.cgr .arc { fill:none; stroke:var(--muted); stroke-width:1.4 }
+.cgr .arc.chosen { stroke:var(--blue); stroke-width:2.6 }
+.cgr th, .cgr td { padding-inline:.6em }
+.cgr tr.now td { color:var(--blue) }
+.cgr tr.now td:first-child { box-shadow:inset 3px 0 var(--blue) }

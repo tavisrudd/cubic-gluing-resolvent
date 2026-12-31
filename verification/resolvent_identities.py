@@ -87,8 +87,8 @@ def main() -> str:
     ])
     assert sp.expand(chordal - 4 * hankel.det()) == 0
 
-    # The diagonal normalization of the displayed seven coefficients gives
-    # precisely VGY's two parameters with signed coordinate s=ct.
+    # Parameters after the diagonal normalization displayed in the paper,
+    # with s=ct.  They are entered here; the substitution is not replayed.
     fourier_a = -32 * (s - 3) ** 4 / (9 * (s + 1) ** 3 * (s + 3) ** 2)
     fourier_b = -8 * (s - 3) ** 2 * (s - 1) / ((s + 1) * (s + 3) ** 2)
 
@@ -208,7 +208,7 @@ def main() -> str:
     assert parity(rational_three_cycle) == parity(exotic_three_cycle) == 0
 
     lines = [
-        "Fourier comparison: u=ct with c^2=5 gives the VGY normal form",
+        "Fourier coefficients of P and Q checked, with c^2=5",
         "at ct=-3 the cubic is four times the Hankel catalecticant",
         "VGY j(u) = 9(3u^2+5)(27u^2+5)^3/(125u^2)",
         "T=81t^2 gives j=(T+27)(T+3)^3/T",

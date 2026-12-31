@@ -1,4 +1,4 @@
-Fourier comparison: u=ct with c^2=5 gives the VGY normal form
+Fourier coefficients of P and Q checked, with c^2=5
 at ct=-3 the cubic is four times the Hankel catalecticant
 VGY j(u) = 9(3u^2+5)(27u^2+5)^3/(125u^2)
 T=81t^2 gives j=(T+27)(T+3)^3/T

@@ -1,0 +1,72 @@
+{
+ "context": "Two cubic forms \\(P\\) and \\(Q\\) that the group \\(A_5\\) preserves span a pencil of cubic threefolds \\(P+tQ=0\\). The [intermediate Jacobian](term:jacobian) of each smooth one is built, up to a finite kernel, from copies of one elliptic curve, the norm axis. At the prime 2 an earlier paper by the same author found [five candidates for the kernel](term:packet), three rational and two golden. How are the two kinds related? The rational ones are the three nonzero two-torsion points of the norm axis. This paper proves that the golden ones record whether a loop permutes those three points evenly or oddly. Equations of [van Geemen and Yamauchi](source:vgy) then give the \\(j\\)-invariant of the curve as a function of \\(t\\).",
+ "figure": {
+  "title": "When do the golden sheets change places?",
+  "text": "Move the parameter \\(t\\) along a path. The three points on the right stand for the rational candidates, and the points 1 and 2 on the left for the golden ones. Start with the half turn, which returns \\(T=81t^2\\) to its first value but changes the sign of \\(t\\). Then try the paths that bring \\(t\\) itself back."
+ },
+ "results": [
+  [
+   "thm:main",
+   "The \\(j\\)-invariant of the norm axis as a function of \\(T=81t^2\\), and both sets of candidates as covers of the modular curve \\(X_0(3)\\)."
+  ],
+  [
+   "prop:chordal-factor",
+   "The limit at \\(T=729/5\\), where the cubic is singular along a curve."
+  ]
+ ],
+ "matters": [
+  "The golden pair is not a second piece of data. [A calculation on five points](result:lem:sign) shows that it is the [sign of the permutation](term:sign) of the rational triple.",
+  "The cubic itself selects one golden candidate. Over the smooth cubics with the sign of \\(t\\) kept, [any one rational candidate then determines the other two](result:cor:golden-orientation).",
+  "A singular cubic need not be a cusp. Of the four values \\(T=0,\\infty,-27,729/5\\) that are removed, only \\(0\\) and \\(\\infty\\) are cusps of \\(X_0(3)\\)."
+ ],
+ "terms": {
+  "jacobian": {
+   "title": "Intermediate Jacobian and norm axis",
+   "text": "A smooth cubic threefold has an intermediate Jacobian, a complex torus of dimension five with a principal polarization. It is built from the third cohomology of the threefold. In this pencil the group \\(A_5\\) acts on it. A subgroup of order five fixes an elliptic curve in it, and this curve is the norm axis. There are six conjugate axes.",
+   "pictures": [],
+   "more": {
+    "text": "Intermediate Jacobian on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Intermediate_Jacobian"
+   }
+  },
+  "packet": {
+   "title": "The five gluing candidates",
+   "text": "Take six copies of the norm axis and divide by the diagonal copy. The result has dimension five and maps onto the intermediate Jacobian with finite kernel. The part of the kernel of order a power of two must be one of five subgroups that \\(A_5\\) preserves. Over each cubic they correspond to the five points of the projective line over the field with four elements. The three points over the field with two elements are called rational, and the other two golden. The actual kernel is one of the golden ones.",
+   "pictures": [],
+   "more": {
+    "text": "Projective line on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Projective_line"
+   }
+  },
+  "sign": {
+   "title": "Sign of a permutation",
+   "text": "A permutation of three things is odd when it exchanges two of them, and even when it moves all three in a cycle or none. A cover with three sheets has a double cover attached to it. A loop exchanges the two sheets of the double cover exactly when it permutes the three sheets by an odd permutation. For the roots of a cubic polynomial, adjoining a square root of the discriminant gives this double cover.",
+   "pictures": [
+    {
+     "image": "terms/five-points.svg",
+     "title": "Two maps of the five points",
+     "alt": "Two rows of five points, three filled and two open. In the upper row arrows exchange the second and third filled points and also the two open points. In the lower row arrows move the three filled points in a cycle and the open points have no arrows.",
+     "caption": "The points are \\(\\infty,0,1\\), filled, and \\(\\omega,\\omega^2\\), open, over the field with four elements. Above, \\(x\\mapsto x+1\\) is odd on both sets. Below, \\(x\\mapsto1/(x+1)\\) is even on both."
+    }
+   ],
+   "more": {
+    "text": "Parity of a permutation on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parity_of_a_permutation"
+   }
+  }
+ },
+ "related": [
+  {
+   "paper": "icosahedral-cubic-pencil",
+   "relation": "The same pencil at the prime 3, where the same modular curve appears."
+  }
+ ],
+ "sources": {
+  "vgy": {
+   "url": "https://doi.org/10.4310/PAMQ.2016.v12.n1.a5",
+   "title": "On intermediate Jacobians of cubic threefolds admitting an automorphism of order five",
+   "citation": "B. van Geemen and T. Yamauchi, Pure and Applied Mathematics Quarterly 12 (2016), 141–164",
+   "text": "The proof of Proposition 3.1 gives a Weierstrass equation for the elliptic factor. The paper starts its computation from it."
+  }
+ }
+}

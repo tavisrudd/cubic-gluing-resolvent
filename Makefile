@@ -1,7 +1,8 @@
 export SOURCE_DATE_EPOCH = 1767225600
 export FORCE_SOURCE_DATE = 1
 
-TEXSHELL ?= nix develop .\#manuscript --command
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+TEXSHELL ?= nix develop 'path:./toolchain\#manuscript' --command
 LATEXMK ?= $(TEXSHELL) latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
 PYTHON ?= nix shell nixpkgs\#python3 -c python3
@@ -20,6 +21,7 @@ evidence:
 	nix-shell -p 'python3.withPackages (ps: [ ps.sympy ])' --run \
 		'python3 verification/chordal_transversality.py --check verification/chordal-transversality.txt'
 	$(PYTHON) verification/subgroup_check.py --check verification/subgroup-check.txt
+	$(PYTHON) verification/degenerations.py --check verification/degenerations.txt
 	cd verification && sha256sum --check SHA256SUMS
 
 manuscript: $(SOURCE)

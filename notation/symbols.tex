@@ -1,0 +1,1014 @@
+% Scoped symbol definitions for "The Discriminant Resolvent of the A_5-Cubic Pencil".
+
+% --- Abstract ---
+\ReaderSymbol{paper-start}{A_5}
+  {Alternating group on five letters}{Finite group of order $60$}
+  {It acts on the pencil through a transitive copy inside the permutations of the six coordinates. That copy is called nonstandard.}
+  {}
+  {sec:result}
+\ReaderSymbol{paper-start}{E[2]}
+  {Two-torsion of the norm axis}{Group of order four on each fibre}
+  {The points of the elliptic norm axis that are killed by $2$. Each fibre has three nonzero ones.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{t}
+  {Signed cubic parameter}{Coordinate on the pencil}
+  {The coefficient of $Q$ in the cubic $P+tQ=0$. Changing its sign gives an isomorphic cubic.}
+  {}
+  {sec:result}
+\ReaderSymbol{paper-start}{T}
+  {Unmarked parameter}{Coordinate, equal to $81t^2$}
+  {The square of $9t$. It does not see the sign of $t$.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{j}
+  {Modular invariant of an elliptic curve}{Rational function of $T$}
+  {The $j$-invariant of the elliptic norm axis. It determines an elliptic curve over an algebraically closed field up to isomorphism.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{X_0(6)}
+  {Modular curve of level six}{Compact modular curve}
+  {It parametrizes elliptic curves with a cyclic subgroup of order six. Over $X_0(3)$ it is the cover that chooses a nonzero two-torsion point.}
+  {}
+  {sec:modular}
+\ReaderSymbol{paper-start}{r}
+  {Sign coordinate}{Square root of $T$}
+  {The coordinate on the sign cover. After one choice of sign it equals $9t$.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{\Gamma_0(3)}
+  {Congruence subgroup}{Subgroup of $\operatorname{SL}_2(\Z)$}
+  {The integral matrices of determinant one that are upper triangular modulo $3$.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{\Gamma(2)}
+  {Principal congruence subgroup}{Subgroup of $\operatorname{SL}_2(\Z)$}
+  {The integral matrices of determinant one that are the identity modulo $2$.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{A_3}
+  {Alternating group on three letters}{Cyclic group of order three}
+  {The even permutations of the three rational sheets.}
+  {}
+  {thm:main}
+\ReaderSymbol{paper-start}{A_2}
+  {Type of singular point}{Singularity type}
+  {A singular point of type $A_2$ is the first degenerate one after an ordinary double point. Here $A_2$ is not a group.}
+  {}
+  {thm:main}
+
+% --- Section 1 ---
+\ReaderUse{sec:result}{paper-start}{A_5}
+\ReaderUse{sec:result}{paper-start}{t}
+\ReaderUse{sec:result}{paper-start}{T}
+\ReaderUse{sec:result}{paper-start}{j}
+\ReaderUse{sec:result}{paper-start}{X_0(6)}
+\ReaderUse{sec:result}{paper-start}{r}
+\ReaderUse{sec:result}{paper-start}{\Gamma_0(3)}
+\ReaderUse{sec:result}{paper-start}{\Gamma(2)}
+\ReaderUse{sec:result}{paper-start}{A_3}
+\ReaderSymbol{sec:result}{W}
+  {Coordinate space of the pencil}{Five-dimensional complex vector space}
+  {The hyperplane in $\C^6$ on which the six coordinates add up to zero.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{\C^6}
+  {Six-dimensional coordinate space}{Complex vector space}
+  {The space with coordinates $z_0,\ldots,z_5$. It contains the hyperplane $W$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{z_i}
+  {Coordinate}{Linear coordinate on $\C^6$}
+  {One of the six coordinates that $A_5$ permutes. The subscript runs from $0$ to $5$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{i}
+  {Index of a coordinate}{Integer from $0$ to $5$}
+  {It runs over all six coordinates in $P$ and over the triple $I$ in $Q$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{S_6}
+  {Symmetric group on six letters}{Finite group}
+  {All permutations of the six coordinates.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{\mathcal T_+}
+  {Orbit of triples}{Set of ten three-element subsets}
+  {One of the two orbits of $A_5$ on the three-element subsets of $\{0,\ldots,5\}$. The sign in the subscript says which one.}
+  {}
+  {sec:result}
+\ReaderAlias{sec:result}{\mathcal T_+}{\mathcal T_-}
+\ReaderSymbol{sec:result}{P}
+  {Sum of cubes}{Cubic form on $W$}
+  {The sum of the third powers of the six coordinates.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{Q}
+  {Signed sum of triple products}{Cubic form on $W$}
+  {The products $z_iz_jz_k$ over the triples in $\mathcal T_+$ minus those over the triples in $\mathcal T_-$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{I}
+  {Triple of indices}{Three-element subset of $\{0,\ldots,5\}$}
+  {The index of a product in the sum that defines $Q$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{X_t}
+  {Member of the cubic pencil}{Cubic threefold}
+  {The hypersurface $P+tQ=0$ in $\PP(W)$. The subscript is the value of the parameter.}
+  {}
+  {sec:result}
+\ReaderAlias{sec:result}{X_t}{X_{-t}}
+\ReaderSymbol{sec:result}{X_\infty}
+  {Member at infinity}{Cubic threefold}
+  {The hypersurface $Q=0$ in $\PP(W)$, the member of the pencil at $t=\infty$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{\PP}
+  {Projective space of lines}{Projective space}
+  {The one-dimensional subspaces of the vector space in the argument. Applied to $\mathcal E[2]$ it gives the three nonzero two-torsion points of each fibre.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{S_5}
+  {Normalizer of the pencil group}{Finite group of order $120$}
+  {The normalizer of $A_5$ in $S_6$. Its elements outside $A_5$ exchange the two orbits of triples.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{N_{S_6}}
+  {Normalizer}{Subgroup of $S_6$}
+  {The permutations in $S_6$ that carry the subgroup in the argument to itself by conjugation.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{\PP^1_t}
+  {Line of the signed parameter}{Projective line}
+  {The projective line with coordinate $t$. At $t=\infty$ the cubic is $Q=0$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{B^\circ}
+  {Marked smooth cubic base}{Curve}
+  {The set of $t$ for which $X_t$ is smooth. The sign of $t$ is kept, and with it the action of $A_5$.}
+  {}
+  {sec:result}
+\ReaderSymbol{sec:result}{\mathcal J}
+  {Relative intermediate Jacobian}{Family of principally polarized abelian fivefolds}
+  {Its fibre is the intermediate Jacobian of the cubic threefold over the same point of the base.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{\mathcal E}
+  {Elliptic norm axis}{Family of elliptic curves}
+  {The elliptic curve inside the intermediate Jacobian that is attached to the pencil. Six conjugate copies of it make up the isogeny $f$.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{f}
+  {Six-axis isogeny}{Isogeny onto $\mathcal J$}
+  {The $A_5$-equivariant isogeny from the product built out of the norm axis onto the intermediate Jacobian. The two-primary part of its kernel is the actual gluing kernel.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{\Omega}
+  {Set of the six axes}{Set with six elements}
+  {The six conjugate subgroups $D_5$ of $A_5$. The group $A_5$ permutes them by conjugation.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{D_5}
+  {Dihedral group}{Subgroup of $A_5$ of order ten}
+  {The group $A_5$ has six conjugate subgroups of this kind, and they form the set $\Omega$.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{\mathbf Z^\Omega}
+  {Permutation lattice of the six axes}{Free abelian group of rank six}
+  {Integer vectors with one entry for each of the six axes. The form $6I_6-J_6$ is written in these entries.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{\mathbf Z\mathbf1}
+  {Constant vectors}{Subgroup of rank one}
+  {The multiples of the vector with all six entries equal to one. The form $6I_6-J_6$ vanishes on them.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{I_6}
+  {Identity matrix}{Matrix with six rows and columns}
+  {The identity matrix of size six.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{J_6}
+  {All-ones matrix}{Matrix with six rows and columns}
+  {The matrix of size six whose entries are all one.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{\mathscr P}
+  {Five-sheet packet}{Finite cover of degree five}
+  {Its sheets are the $A_5$-stable maximal isotropic halves of the two-primary discriminant. These are the candidate gluing kernels. Three of them are rational and two are golden.}
+  {}
+  {eq:packet}
+\ReaderSymbol{sec:result}{\F_2}
+  {Field with two elements}{Finite field}
+  {The scalars that act on two-torsion points.}
+  {}
+  {eq:packet}
+\ReaderSymbol{sec:result}{\F_4}
+  {Field with four elements}{Finite field}
+  {The quadratic extension of $\F_2$. A projective line over it has five points.}
+  {}
+  {eq:packet}
+\ReaderSymbol{sec:result}{\PP_{\F_4}}
+  {Projective line over the field with four elements}{Set of five points}
+  {The lines through the origin in a two-dimensional vector space over $\F_4$.}
+  {}
+  {eq:packet}
+\ReaderSymbol{sec:result}{\mathcal E[2]}
+  {Two-torsion of the norm axis}{Local system of groups of order four}
+  {The points of $\mathcal E$ that are killed by $2$. On each fibre they form a two-dimensional vector space over $\F_2$.}
+  {}
+  {prop:programme-input}
+\ReaderSymbol{sec:result}{J}
+  {The invariant as a function of the parameter}{Rational function}
+  {The function $J(T)=(T+27)(T+3)^3/T$. It gives the $j$-invariant of the norm axis.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:result}{X_0(3)}
+  {Modular curve of level three}{Compact modular curve}
+  {It parametrizes elliptic curves with a subgroup of order three. The parameter $T$ is a coordinate on it.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:result}{\Gal}
+  {Galois image}{Subgroup of $S_3$}
+  {The group of permutations of the three nonzero two-torsion points that comes from the monodromy of the local system in the argument.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:result}{S_3}
+  {Symmetric group on three letters}{Finite group of order six}
+  {All permutations of the three nonzero two-torsion points.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:result}{\Q}
+  {Rational numbers}{Field}
+  {The field of constants of the function field of the sign cover.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:result}{C_3}
+  {Cyclic group of order three}{Finite group}
+  {It is isomorphic to $A_3$.}
+  {}
+  {thm:main}
+
+% --- Section 2 ---
+\ReaderSymbol{sec:finite}{V}
+  {Binary plane}{Two-dimensional vector space over $\F_2$}
+  {The model for the two-torsion of one elliptic curve. It has three nonzero vectors.}
+  {}
+  {sec:finite}
+\ReaderSymbol{sec:finite}{V_4}
+  {Plane after extension of scalars}{Two-dimensional vector space over $\F_4$}
+  {The space $\F_4\otimes_{\F_2}V$. The subscript names the field with four elements.}
+  {}
+  {sec:finite}
+\ReaderUse{sec:finite}{sec:result}{\F_2}
+\ReaderUse{sec:finite}{sec:result}{\F_4}
+\ReaderSymbol{sec:finite}{\PP_{\F_2}}
+  {Projective line over the field with two elements}{Set of three points}
+  {$\PP_{\F_2}(V)$ is the set of lines of $V$, which correspond to its three nonzero vectors.}
+  {}
+  {sec:finite}
+\ReaderUse{sec:finite}{sec:result}{\PP_{\F_4}}
+\ReaderSymbol{sec:finite}{D}
+  {The two nonrational points}{Set of two points}
+  {$D(V)$ is the complement of the three points of $\PP_{\F_2}(V)$ among the five points of $\PP_{\F_4}(V_4)$.}
+  {}
+  {sec:finite}
+\ReaderSymbol{sec:finite}{\PP}
+  {Projective line of the plane}{Set of three points}
+  {$\PP(V)$ is the set of lines of $V$ over $\F_2$.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{S_3}
+  {Symmetric group on three letters}{Finite group of order six}
+  {The permutations of the three points of $\PP(V)$. It is isomorphic to $\operatorname{GL}(V)$.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{C_2}
+  {Group of order two}{Finite group}
+  {In $S_3$ it is the stabilizer of one of the three points. It is also the group that exchanges the sheets of a double cover.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{A_3}
+  {Alternating group on three letters}{Cyclic group of order three}
+  {The even permutations in $S_3$.}
+  {}
+  {lem:sign}
+\ReaderUse{sec:finite}{sec:result}{C_3}
+\ReaderSymbol{sec:finite}{\PP^1}
+  {Projective line}{Set of points}
+  {$\PP^1$ over a field is the field together with one point $\infty$.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{\infty}
+  {Point at infinity}{Point of the projective line}
+  {The point of the projective line that is not an element of the field.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{\omega}
+  {Element outside the small field}{Element of $\F_4$}
+  {An element of $\F_4$ that is not in $\F_2$. The other one is $\omega^2$.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{x}
+  {Coordinate on the projective line}{Point of $\PP^1(\F_4)$}
+  {The variable in the two transformations that generate $\operatorname{PGL}_2(\F_2)$.}
+  {}
+  {lem:sign}
+\ReaderSymbol{sec:finite}{C}
+  {Cover of degree three}{Finite étale cover of $S$}
+  {A cover whose three sheets are permuted by monodromy.}
+  {}
+  {sec:finite}
+\ReaderSymbol{sec:finite}{S}
+  {Base of the cover}{Scheme}
+  {The base over which the cover of degree three and its orientation cover are taken.}
+  {}
+  {sec:finite}
+\ReaderSymbol{sec:finite}{\Or}
+  {Orientation cover}{Double cover of $S$}
+  {The double cover given by the sign of the monodromy of a cover of degree three. A loop exchanges its sheets when it permutes the three sheets by an odd permutation.}
+  {}
+  {sec:finite}
+\ReaderSymbol{sec:finite}{H^1}
+  {First cohomology}{Set of classes of torsors}
+  {$H^1(S,C_2)$ classifies the double covers of $S$ up to isomorphism.}
+  {}
+  {eq:torsor-class}
+\ReaderUse{sec:finite}{paper-start}{r}
+\ReaderUse{sec:finite}{paper-start}{t}
+
+\ReaderSymbol{rem:higher-prime}{V}
+  {Plane over a prime field}{Two-dimensional vector space over $\F_\ell$}
+  {In this remark the field is $\F_\ell$ and not only $\F_2$.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{\F_\ell}
+  {Prime field}{Finite field with $\ell$ elements}
+  {The field of scalars of the plane in this remark.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{\F_{\ell^2}}
+  {Quadratic extension of the prime field}{Finite field with $\ell^2$ elements}
+  {For $\ell=2$ it is the field with four elements.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{\ell}
+  {Prime number}{Prime}
+  {The number of elements of the field in this remark. The rest of the paper uses the case $\ell=2$.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{B}
+  {Borel subgroup}{Subgroup of $\operatorname{PGL}(V)$}
+  {The stabilizer of one point of $\PP^1(\F_\ell)$.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{C_{\rm ns}}
+  {Nonsplit Cartan subgroup}{Cyclic subgroup of $\operatorname{PGL}(V)$}
+  {The stabilizer of one point of $\PP^1(\F_{\ell^2})$ that is not in $\PP^1(\F_\ell)$. For $\ell=2$ it is $A_3$.}
+  {}
+  {rem:higher-prime}
+\ReaderSymbol{rem:higher-prime}{N_{\rm ns}}
+  {Normalizer of the Cartan subgroup}{Subgroup of $\operatorname{PGL}(V)$}
+  {The stabilizer of a pair of points exchanged by Frobenius. For $\ell=2$ it is the whole group.}
+  {}
+  {rem:higher-prime}
+
+\ReaderSymbol{passage:weierstrass}{E}
+  {Elliptic curve}{Curve given by a Weierstrass equation}
+  {A local model $y^2=x^3+Ax+B$ over a base on which $2$ is invertible.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{x}
+  {First Weierstrass coordinate}{Function on $E$}
+  {At a nonzero two-torsion point it is a root of $f_2$.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{y}
+  {Second Weierstrass coordinate}{Function on $E$}
+  {It vanishes at the nonzero two-torsion points.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{A}
+  {Weierstrass coefficient}{Function on the base}
+  {The coefficient of $x$ in the equation of $E$.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{B}
+  {Weierstrass coefficient}{Function on the base}
+  {The constant term in the equation of $E$.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{f_2}
+  {Two-division cubic}{Polynomial of degree three}
+  {The polynomial $x^3+Ax+B$. Its roots are the nonzero two-torsion points.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{u}
+  {Square root of the discriminant}{Coordinate on the orientation cover}
+  {It satisfies $u^2=\disc(f_2)$. Its two signs are the two sheets.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{\disc}
+  {Discriminant of a polynomial}{Function on the base}
+  {For $x^3+Ax+B$ it equals $-4A^3-27B^2$. It is zero exactly when two roots coincide.}
+  {}
+  {passage:weierstrass}
+\ReaderSymbol{passage:weierstrass}{\Delta_E}
+  {Elliptic discriminant}{Nowhere vanishing section of the twelfth power of the Hodge line}
+  {In the local equation it is $16\disc(f_2)$. It is a function only after the Hodge line has been trivialized.}
+  {}
+  {passage:weierstrass}
+
+% --- Section 3 ---
+\ReaderSymbol{sec:axis}{u}
+  {Rescaled cubic parameter}{Coordinate on the pencil, equal to $ct$}
+  {The parameter $t$ multiplied by the square root $c$ of $5$, so that $u^2=5t^2$. In the coordinate comparison it is written $s$.}
+  {}
+  {sec:axis}
+\ReaderSymbol{sec:axis}{a}
+  {First parameter of the normal form}{Rational function of $u$}
+  {One of the two parameters of van Geemen and Yamauchi's normal form. On the pencil it is the displayed function $a(u)$. It enters the Weierstrass coefficients. In the comparison below it is written with $s$ in place of $u$.}
+  {}
+  {sec:axis}
+\ReaderSymbol{sec:axis}{b}
+  {Second parameter of the normal form}{Rational function of $u$}
+  {One of the two parameters of van Geemen and Yamauchi's normal form. On the pencil it is the displayed function $b(u)$. It enters the Weierstrass coefficients. In the comparison below it is written with $s$ in place of $u$.}
+  {}
+  {sec:axis}
+\ReaderSymbol{sec:axis}{a_1}
+  {Generalized Weierstrass coefficient}{Polynomial in $a$ and $b$}
+  {A coefficient of the equation $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$. The subscript follows the usual numbering.}
+  {}
+  {sec:axis}
+\ReaderAlias{sec:axis}{a_1}{a_2, a_3, a_4, a_6}
+\ReaderSymbol{sec:axis}{s}
+  {Rescaled cubic parameter}{Coordinate, equal to $ct$}
+  {The parameter $t$ multiplied by a square root of $5$. It is the parameter $u$ of the displayed functions $a(u)$ and $b(u)$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{sec:axis}{c}
+  {Square root of five}{Number in the field of fifth roots of unity}
+  {The number $2\zeta^3+2\zeta^2+1$, where $\zeta$ is the chosen fifth root of unity. Its square is $5$.}
+  {}
+  {passage:fourier}
+\ReaderUse{sec:axis}{paper-start}{t}
+\ReaderUse{sec:axis}{paper-start}{T}
+\ReaderSymbol{sec:axis}{j}
+  {Modular invariant of an elliptic curve}{Rational function of the parameter}
+  {The $j$-invariant of an elliptic curve. For the family of the paper it depends only on $t^2$.}
+  {}
+  {eq:j-t}
+\ReaderUse{sec:axis}{sec:result}{J}
+\ReaderUse{sec:axis}{sec:result}{X_t}
+\ReaderSymbol{sec:axis}{c_4}
+  {Weierstrass invariant}{Polynomial in the Weierstrass coefficients}
+  {A standard invariant of a Weierstrass equation. The $j$-invariant is $c_4^3/\Delta$.}
+  {}
+  {sec:axis}
+\ReaderSymbol{sec:axis}{\Delta}
+  {Discriminant}{Polynomial in the Weierstrass coefficients}
+  {The discriminant of a Weierstrass equation. The curve is smooth where it is not zero.}
+  {}
+  {eq:tate-invariants}
+\ReaderUse{sec:axis}{sec:result}{X_0(3)}
+\ReaderSymbol{sec:axis}{E_T}
+  {Tate normal form}{Elliptic curve depending on $T$}
+  {The curve with the displayed equation. The point $(0,0)$ has order three. The subscript is the value of $T$.}
+  {}
+  {eq:tate}
+\ReaderSymbol{sec:axis}{x}
+  {First Weierstrass coordinate}{Function on $E_T$}
+  {A coordinate in the equation of the Tate normal form.}
+  {}
+  {eq:tate}
+\ReaderSymbol{sec:axis}{y}
+  {Second Weierstrass coordinate}{Function on $E_T$}
+  {A coordinate in the equation of the Tate normal form.}
+  {}
+  {eq:tate}
+\ReaderUse{sec:axis}{sec:result}{A_5}
+
+\ReaderSymbol{passage:fourier}{k}
+  {Index of a coordinate}{Element of $\F_5$}
+  {The number of one of the five coordinates that are permuted cyclically.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{\F_5}
+  {Field with five elements}{Finite field}
+  {The index set of five of the six coordinates.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{\infty}
+  {Index of the sixth coordinate}{Symbol}
+  {The label of the coordinate that is not indexed by $\F_5$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{\zeta}
+  {Fifth root of unity}{Complex number}
+  {A chosen primitive fifth root of unity.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{z_k}
+  {Original coordinate}{Linear coordinate on the space of the cubic}
+  {One of the six coordinates of the pencil, written in Fourier coordinates. The subscript is its index in $\F_5$ or $\infty$.}
+  {}
+  {passage:fourier}
+\ReaderAlias{passage:fourier}{z_k}{z_\infty}
+\ReaderSymbol{passage:fourier}{X_0}
+  {Fourier coordinate}{Linear coordinate on the space of the cubic}
+  {A coordinate on which a cyclic shift of the five indices acts by a power of $\zeta$. The subscript gives the power, and $X_0$ is fixed.}
+  {}
+  {passage:fourier}
+\ReaderAlias{passage:fourier}{X_0}{X_m, X_1, X_2, X_3, X_4}
+\ReaderSymbol{passage:fourier}{m}
+  {Frequency}{Integer from $1$ to $4$}
+  {The index of a Fourier coordinate in the sum.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{x}
+  {Renamed Fourier coordinate}{Linear coordinate}
+  {Another name for $X_4$. Later in the passage it is rescaled.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{u}
+  {Renamed Fourier coordinate}{Linear coordinate}
+  {Another name for $X_3$. In this passage $u$ is not the rescaled parameter $ct$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{v}
+  {Renamed Fourier coordinate}{Linear coordinate}
+  {Another name for $X_2$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{z}
+  {Renamed Fourier coordinate}{Linear coordinate}
+  {Another name for $X_1$. Later in the passage it is rescaled.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{y}
+  {Renamed Fourier coordinate}{Linear coordinate}
+  {Another name for $X_0$. Later in the passage it is rescaled.}
+  {}
+  {passage:fourier}
+\ReaderUse{passage:fourier}{sec:result}{P}
+\ReaderUse{passage:fourier}{sec:result}{Q}
+\ReaderSymbol{passage:fourier}{A_-}
+  {Coefficient of the rescaling}{Linear polynomial in $s$}
+  {The number $1-s/3$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{A_+}
+  {Coefficient of the rescaling}{Linear polynomial in $s$}
+  {The number $1+s/3$.}
+  {}
+  {passage:fourier}
+
+\ReaderSymbol{prop:actual-axis}{D_5}
+  {Dihedral group}{Subgroup of $A_5$ of order ten}
+  {The proof uses it as the normalizer in $A_5$ of a subgroup of order five. It keeps the fixed line of that subgroup, which gives the norm axis.}
+  {}
+  {prop:actual-axis}
+\ReaderUse{prop:actual-axis}{sec:result}{\Omega}
+\ReaderUse{prop:actual-axis}{sec:result}{B^\circ}
+\ReaderSymbol{prop:actual-axis}{C_5}
+  {Subgroup of order five}{Cyclic subgroup of $D_5$}
+  {The only subgroup of order five in the chosen $D_5$. The quotient curves are formed by it.}
+  {}
+  {prop:actual-axis}
+\ReaderUse{prop:actual-axis}{sec:result}{\mathcal E[2]}
+\ReaderSymbol{prop:actual-axis}{D}
+  {Twisting factor}{Polynomial in $T$}
+  {The product $D(T)=(T+27)(T-729/5)$. The two elliptic curves may differ by the quadratic twist by this function.}
+  {}
+  {prop:actual-axis}
+
+\ReaderSymbol{proof-prop:actual-axis}{\widetilde H}
+  {Étale double cover}{Curve}
+  {A connected double cover of $H$ without branch points. Its Prym variety is the intermediate Jacobian.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{H}
+  {Base curve of the double cover}{Curve}
+  {The curve below $\widetilde H$ in van Geemen and Yamauchi's diagram.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\widetilde H_0}
+  {Quotient of the double cover}{Curve}
+  {The quotient of $\widetilde H$ by the cyclic group of order five.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{H_0}
+  {Quotient of the base curve}{Curve}
+  {The quotient of $H$ by the cyclic group of order five.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\phi}
+  {Pullback homomorphism}{Homomorphism of abelian varieties}
+  {It pulls classes back from the quotient cover to the original cover and maps $P_0$ to $P$.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\bar\phi}
+  {Pullback onto the axis}{Homomorphism of elliptic curves}
+  {The map $\phi$ regarded as a map to its image $\mathcal E$. The proof shows that its degree is one.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{P_0}
+  {Prym variety of the quotient cover}{Elliptic curve}
+  {The Prym variety of $\widetilde H_0\to H_0$. It is van Geemen and Yamauchi's elliptic factor.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{P}
+  {Prym variety of the double cover}{Principally polarized abelian fivefold}
+  {The Prym variety of $\widetilde H\to H$. It is the intermediate Jacobian of the cubic.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{J(X)}
+  {Intermediate Jacobian}{Principally polarized abelian fivefold}
+  {The intermediate Jacobian of the cubic threefold $X$. Here $J$ is not the $j$-map.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\Xi_0}
+  {Principal polarization of the small Prym}{Principal polarization}
+  {The principal polarization of $P_0$ as a Prym variety.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\Xi}
+  {Principal polarization of the Prym}{Principal polarization}
+  {The principal polarization of $P$ as a Prym variety.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{U}
+  {Open set of smooth quotient diagrams}{Open subset of $B^\circ$}
+  {The parameters in $B^\circ$ for which the curves in the quotient diagram are smooth.}
+  {}
+  {prop:actual-axis}
+\ReaderUse{proof-prop:actual-axis}{sec:result}{B^\circ}
+\ReaderUse{proof-prop:actual-axis}{sec:result}{\mathcal E}
+\ReaderUse{proof-prop:actual-axis}{sec:result}{\mathcal J}
+\ReaderSymbol{proof-prop:actual-axis}{i}
+  {Inclusion of the axis}{Homomorphism of abelian schemes}
+  {The inclusion of the norm axis $\mathcal E$ in the intermediate Jacobian $\mathcal J$.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{\lambda_{\mathcal E}}
+  {Polarization of an elliptic curve}{Principal polarization}
+  {The principal polarization of the elliptic curve in the subscript.}
+  {}
+  {prop:actual-axis}
+\ReaderAlias{proof-prop:actual-axis}{\lambda_{\mathcal E}}{\lambda_{P_0}}
+\ReaderSymbol{proof-prop:actual-axis}{c_4}
+  {Weierstrass invariant}{Function of the parameter}
+  {A standard invariant of a Weierstrass equation. The superscript names the equation, VGY for van Geemen and Yamauchi and T for Tate.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{c_6}
+  {Weierstrass invariant}{Function of the parameter}
+  {The second standard invariant of a Weierstrass equation. The superscript names the equation, VGY for van Geemen and Yamauchi and T for Tate.}
+  {}
+  {prop:actual-axis}
+\ReaderSymbol{proof-prop:actual-axis}{q}
+  {Twist ratio}{Function of the parameter}
+  {A quotient of the invariants of the two equations. Up to squares it tells by which quadratic twist they differ.}
+  {}
+  {prop:actual-axis}
+
+% --- Section 4 ---
+\ReaderSymbol{sec:modular}{S_3}
+  {Symmetric group on three letters}{Finite group of order six}
+  {The permutations of the three nonzero two-torsion points. It is isomorphic to $\operatorname{SL}_2(\F_2)$.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:modular}{\rho_2}
+  {Reduction modulo two}{Surjective homomorphism}
+  {It sends an integral matrix in $\Gamma_0(3)$ to its class modulo $2$.}
+  {}
+  {sec:modular}
+\ReaderUse{sec:modular}{paper-start}{\Gamma_0(3)}
+\ReaderUse{sec:modular}{paper-start}{\Gamma(2)}
+\ReaderUse{sec:modular}{sec:result}{\F_2}
+\ReaderSymbol{sec:modular}{\Gamma_{\mathrm{sgn}}(6)}
+  {Sign subgroup}{Subgroup of index two in $\Gamma_0(3)$}
+  {The matrices in $\Gamma_0(3)$ that permute the three nonzero two-torsion points evenly.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:modular}{\Gamma(2,3)}
+  {Splitting subgroup}{Subgroup of index six in $\Gamma_0(3)$}
+  {The intersection of $\Gamma(2)$ and $\Gamma_0(3)$. Its matrices fix all two-torsion points.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:modular}{X(\Gamma(2,3))}
+  {Splitting curve}{Compact modular curve}
+  {The modular curve of $\Gamma(2,3)$. Over $X_0(3)$ it parametrizes all orderings of the three nonzero two-torsion points.}
+  {}
+  {eq:resolvent-square}
+\ReaderSymbol{sec:modular}{X_{\mathrm{sgn}}(6)}
+  {Sign curve}{Compact modular curve}
+  {The modular curve of $\Gamma_{\mathrm{sgn}}(6)$. It is the double cover of $X_0(3)$ given by $r^2=T$.}
+  {}
+  {eq:resolvent-square}
+\ReaderUse{sec:modular}{paper-start}{X_0(6)}
+\ReaderUse{sec:modular}{sec:result}{X_0(3)}
+\ReaderSymbol{sec:modular}{E[2]}
+  {Two-torsion}{Group of order four}
+  {The points of an elliptic curve $E$ that are killed by $2$.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:modular}{y}
+  {Coordinate on the root cover}{Rational function on $X_0(6)$}
+  {A value of $y$ picks one of the three nonzero two-torsion points over a value of $T$.}
+  {}
+  {eq:root}
+\ReaderSymbol{sec:modular}{x}
+  {Chosen two-torsion root}{Rational function on $X_0(6)$}
+  {The first coordinate of the chosen two-torsion point. It is a root of the two-division cubic.}
+  {}
+  {eq:chosen-root}
+\ReaderSymbol{sec:modular}{r}
+  {Coordinate on the sign cover}{Square root of $T$}
+  {Its two signs are the two golden sheets. After one choice of sign it equals $9t$.}
+  {}
+  {eq:sign}
+\ReaderSymbol{sec:modular}{v}
+  {Coordinate on the splitting cover}{Rational function on $X(\Gamma(2,3))$}
+  {It determines $y$, $T$ and $r$ by the displayed formulas. Three values of $v$ lie over each general value of $r$.}
+  {}
+  {eq:split}
+\ReaderUse{sec:modular}{paper-start}{T}
+\ReaderUse{sec:modular}{paper-start}{t}
+\ReaderUse{sec:modular}{paper-start}{A_3}
+\ReaderUse{sec:modular}{sec:result}{C_3}
+\ReaderUse{sec:modular}{sec:result}{B^\circ}
+
+\ReaderSymbol{cor:kummer}{a}
+  {Square root of minus three}{Complex number}
+  {It satisfies $a^2=-3$. In this corollary $a$ is not the parameter of the Weierstrass model.}
+  {}
+  {cor:kummer}
+\ReaderSymbol{cor:kummer}{\sigma}
+  {Deck transformation}{Rational map of order three}
+  {The map $v\mapsto(v-3)/(v+1)$. It keeps $r$ and moves the three sheets cyclically.}
+  {}
+  {eq:deck-sigma}
+\ReaderSymbol{cor:kummer}{\Q}
+  {Rational numbers}{Field}
+  {The deck transformation has rational coefficients, so it is defined over $\Q(r)$.}
+  {}
+  {cor:kummer}
+\ReaderUse{cor:kummer}{paper-start}{A_2}
+\ReaderUse{proof-cor:kummer}{cor:kummer}{a}
+\ReaderUse{proof-cor:kummer}{cor:kummer}{\sigma}
+\ReaderSymbol{proof-cor:kummer}{dr}
+  {Differential of the sign coordinate}{Differential}
+  {The quotient of $dr$ and $dv$ is the derivative of $r$ as a function of $v$.}
+  {}
+  {cor:kummer}
+\ReaderSymbol{proof-cor:kummer}{dv}
+  {Differential of the splitting coordinate}{Differential}
+  {The quotient of $dr$ and $dv$ is the derivative of $r$ as a function of $v$.}
+  {}
+  {cor:kummer}
+
+\ReaderSymbol{passage:two-division}{x}
+  {First Weierstrass coordinate}{Function on the Tate normal form}
+  {At a nonzero two-torsion point it is a root of the displayed cubic.}
+  {}
+  {passage:two-division}
+\ReaderSymbol{passage:two-division}{y}
+  {Second Weierstrass coordinate}{Function on the Tate normal form}
+  {It is eliminated here. It is not the coordinate on the root cover.}
+  {}
+  {passage:two-division}
+
+% --- Section 5 ---
+\ReaderUse{sec:boundary}{paper-start}{\Gamma_0(3)}
+\ReaderUse{sec:boundary}{sec:modular}{\Gamma_{\mathrm{sgn}}(6)}
+\ReaderSymbol{sec:boundary}{\Z}
+  {Integers}{Ring}
+  {The entries of the matrices in the modular group.}
+  {}
+  {sec:boundary}
+\ReaderSymbol{sec:boundary}{g}
+  {Genus of the sign curve}{Nonnegative integer}
+  {The formula subtracts terms for elliptic points of order two and three and for cusps. The result is zero.}
+  {}
+  {sec:boundary}
+\ReaderSymbol{sec:boundary}{h}
+  {Eta Hauptmodul}{Modular function for $\Gamma_0(3)$}
+  {The twelfth power of the quotient $\eta(\tau)/\eta(3\tau)$. It equals $729/T$.}
+  {}
+  {sec:boundary}
+\ReaderSymbol{sec:boundary}{\tau}
+  {Point of the upper half-plane}{Complex number with positive imaginary part}
+  {The variable of the modular functions.}
+  {}
+  {sec:boundary}
+\ReaderSymbol{sec:boundary}{\eta}
+  {Dedekind eta function}{Holomorphic function on the upper half-plane}
+  {The classical modular form of weight one half. It has no zeros on the upper half-plane.}
+  {}
+  {sec:boundary}
+\ReaderUse{sec:boundary}{paper-start}{T}
+\ReaderUse{sec:boundary}{paper-start}{t}
+\ReaderUse{sec:boundary}{paper-start}{r}
+\ReaderUse{sec:boundary}{paper-start}{A_2}
+\ReaderUse{sec:boundary}{paper-start}{A_5}
+\ReaderSymbol{sec:boundary}{\Q}
+  {Rational numbers}{Field}
+  {The field of constants of the function fields that are compared.}
+  {}
+  {sec:boundary}
+\ReaderUse{sec:boundary}{sec:result}{X_0(3)}
+\ReaderUse{sec:boundary}{sec:result}{\PP^1_t}
+\ReaderUse{sec:boundary}{sec:result}{B^\circ}
+
+\ReaderSymbol{prop:chordal-factor}{C_{\rm ico}}
+  {Icosahedral hyperelliptic curve}{Smooth projective curve of genus five}
+  {The double cover of the projective line branched over the twelve points of an icosahedral orbit.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{prop:chordal-factor}{E_{\rm ico}}
+  {Elliptic factor}{Elliptic curve}
+  {The Jacobian of $C_{\rm ico}$ is isogenous to the fifth power of this curve.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{prop:chordal-factor}{w}
+  {Second coordinate of the hyperelliptic curve}{Function on $C_{\rm ico}$}
+  {Its two signs are the two sheets of the double cover.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{prop:chordal-factor}{x}
+  {First coordinate of a curve}{Rational function}
+  {The first coordinate in the equation in which it stands. The equations of $C_{\rm ico}$ and $E_{\rm ico}$ use the letter independently.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{prop:chordal-factor}{y}
+  {Second coordinate of the elliptic curve}{Function on $E_{\rm ico}$}
+  {A coordinate in the equation of $E_{\rm ico}$.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{prop:chordal-factor}{J(C_{\rm ico})}
+  {Jacobian of the hyperelliptic curve}{Principally polarized abelian fivefold}
+  {It is the limit of the intermediate Jacobians at the chordal value. Here $J$ is not the $j$-map.}
+  {}
+  {prop:chordal-factor}
+\ReaderUse{prop:chordal-factor}{sec:result}{J}
+\ReaderSymbol{prop:chordal-factor}{j}
+  {Modular invariant of an elliptic curve}{Rational number}
+  {The $j$-invariant of the elliptic curve $E_{\rm ico}$. It equals the value of the $j$-map at $T=729/5$.}
+  {}
+  {prop:chordal-factor}
+
+\ReaderUse{proof-prop:chordal-factor}{prop:chordal-factor}{C_{\rm ico}}
+\ReaderUse{proof-prop:chordal-factor}{prop:chordal-factor}{E_{\rm ico}}
+\ReaderUse{proof-prop:chordal-factor}{prop:chordal-factor}{j}
+\ReaderUse{proof-prop:chordal-factor}{sec:result}{J}
+\ReaderSymbol{proof-prop:chordal-factor}{\zeta}
+  {Fifth root of unity}{Complex number}
+  {A primitive fifth root of unity.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{p}
+  {Singular point}{Point of $\PP(W)$}
+  {The displayed point with coordinates $1,\zeta,\ldots,\zeta^4,0$. It is singular on $X_{t_0}$, and $Q$ vanishes there.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{\PP}
+  {Projective space of lines}{Projective space}
+  {The one-dimensional subspaces of the vector space in the argument.}
+  {}
+  {prop:chordal-factor}
+\ReaderUse{proof-prop:chordal-factor}{sec:result}{W}
+\ReaderSymbol{proof-prop:chordal-factor}{t_0}
+  {Chosen chordal value}{Complex number with square $9/5$}
+  {One of the two values of $t$ at which the cubic is chordal.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{c}
+  {Fourier scalar}{Square root of five}
+  {The number $1+2(\zeta^2+\zeta^3)$ from the Fourier comparison in Section 3.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{F_{\rm ch}}
+  {Equation of the chordal cubic}{Cubic form in five variables}
+  {A multiple of the equation of $X_{t_0}$ in Fourier coordinates. It is four times the determinant of a symmetric Hankel matrix.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{x}
+  {Fourier coordinate}{Linear coordinate}
+  {One of the three Fourier coordinates of Section 3 that are themselves entries of the Hankel matrix.}
+  {}
+  {proof-prop:chordal-factor}
+\ReaderAlias{proof-prop:chordal-factor}{x}{y, z}
+\ReaderSymbol{proof-prop:chordal-factor}{u}
+  {Fourier coordinate}{Linear coordinate}
+  {One of the two Fourier coordinates of Section 3 that enter the Hankel matrix after multiplication by $i/2$.}
+  {In the icosahedral binary form later in the proof, $u$ is instead a coordinate on the quartic.}
+  {proof-prop:chordal-factor}
+\ReaderAlias{proof-prop:chordal-factor}{u}{v}
+\ReaderSymbol{proof-prop:chordal-factor}{i}
+  {Imaginary unit}{Complex number}
+  {A square root of $-1$.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{X_{t_0}}
+  {Chordal cubic}{Cubic threefold}
+  {The member $P+t_0Q=0$ of the pencil. It is the secant variety of a rational normal quartic curve.}
+  {}
+  {prop:chordal-factor}
+\ReaderUse{proof-prop:chordal-factor}{sec:result}{P}
+\ReaderUse{proof-prop:chordal-factor}{sec:result}{Q}
+\ReaderSymbol{proof-prop:chordal-factor}{Z}
+  {Twelve-point orbit}{Set of twelve points}
+  {The orbit of $p$ under $A_5$. It lies on the curve $C$ and is the zero divisor of $Q$ there.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{C}
+  {Rational normal quartic}{Curve of degree four in $\PP(W)$}
+  {The reduced singular locus of $X_{t_0}$. It is isomorphic to the projective line.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{I_Z}
+  {Homogeneous ideal of the orbit}{Graded ideal}
+  {$I_Z(2)$ is the space of quadrics that vanish on $Z$.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{I_C}
+  {Homogeneous ideal of the quartic}{Graded ideal}
+  {$I_C(d)$ is the space of forms of degree $d$ that vanish on $C$. The proof uses degrees two and three.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{\mathcal O_C}
+  {Line bundle on the quartic}{Invertible sheaf}
+  {$\mathcal O_C(3)$ is the bundle whose sections include the restrictions of cubic forms to $C$. On the projective line it has degree twelve.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{\mathcal O_{\PP^1}}
+  {Line bundle on the projective line}{Invertible sheaf}
+  {The bundle whose degree is the number in brackets.}
+  {}
+  {prop:chordal-factor}
+\ReaderSymbol{proof-prop:chordal-factor}{\PP^1}
+  {Projective line}{Curve of genus zero}
+  {The curve $C$ is isomorphic to it.}
+  {}
+  {prop:chordal-factor}
+\ReaderUse{proof-prop:chordal-factor}{sec:axis}{c_4}
+\ReaderUse{proof-prop:chordal-factor}{sec:axis}{\Delta}
+
+\ReaderSymbol{passage:hankel}{a}
+  {Hankel coordinate}{Linear coordinate}
+  {One of the five entries of a symmetric Hankel matrix with three rows, in the order $a,b,c_0,d,e$.}
+  {}
+  {passage:hankel}
+\ReaderAlias{passage:hankel}{a}{b, c_0, d, e}
+\ReaderSymbol{passage:hankel}{r}
+  {Parameter of the quartic}{Homogeneous coordinate}
+  {The first of two homogeneous coordinates on the projective line. It is not the sign coordinate.}
+  {}
+  {passage:hankel}
+\ReaderSymbol{passage:hankel}{s}
+  {Parameter of the quartic}{Homogeneous coordinate}
+  {The second of two homogeneous coordinates on the projective line.}
+  {}
+  {passage:hankel}
+
+\ReaderSymbol{passage:icosahedral-form}{s}
+  {Coordinate on the quartic}{Homogeneous coordinate}
+  {The first of two homogeneous coordinates on $C\simeq\PP^1$ that are adapted to the icosahedral group.}
+  {}
+  {passage:icosahedral-form}
+\ReaderSymbol{passage:icosahedral-form}{u}
+  {Coordinate on the quartic}{Homogeneous coordinate}
+  {The second of two homogeneous coordinates on $C\simeq\PP^1$ that are adapted to the icosahedral group. It is not a Fourier coordinate.}
+  {}
+  {passage:icosahedral-form}
+
+\ReaderUse{cor:boundary-reconstruction}{proof-prop:chordal-factor}{Z}
+\ReaderUse{cor:boundary-reconstruction}{proof-prop:chordal-factor}{C}
+\ReaderUse{cor:boundary-reconstruction}{sec:result}{Q}
+\ReaderUse{cor:boundary-reconstruction}{sec:result}{W}
+\ReaderUse{cor:boundary-reconstruction}{proof-prop:chordal-factor}{\PP}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{Z}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{C}
+\ReaderUse{proof-cor:boundary-reconstruction}{sec:result}{Q}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{\PP}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{\PP^1}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{I_Z}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{I_C}
+\ReaderUse{proof-cor:boundary-reconstruction}{proof-prop:chordal-factor}{\mathcal O_C}
+\ReaderSymbol{proof-cor:boundary-reconstruction}{H^0}
+  {Space of global sections}{Finite-dimensional complex vector space}
+  {The sections over $C$ of the line bundle in the argument.}
+  {}
+  {cor:boundary-reconstruction}
+
+% --- Section 6 ---
+\ReaderUse{sec:conclusion}{sec:result}{S_3}
+\ReaderUse{sec:conclusion}{sec:finite}{C_2}
+\ReaderUse{sec:conclusion}{sec:finite}{A_3}
+\ReaderUse{sec:conclusion}{sec:finite}{\PP^1}
+\ReaderUse{sec:conclusion}{sec:result}{\F_2}
+\ReaderUse{sec:conclusion}{sec:result}{\F_4}
+\ReaderUse{sec:conclusion}{sec:finite}{\omega}
+\ReaderUse{sec:conclusion}{paper-start}{T}
